@@ -1,0 +1,6 @@
+build/
+bin/
+*.class
+.env
+*.log
+.metadata/
